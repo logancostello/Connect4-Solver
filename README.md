@@ -2,7 +2,7 @@
 A program that perfectly solves all possible Connect 4 positions (and my first project in rust!)
 
 ## Overview
-In this project, I set out to solve Connect 4. In practice, what that means is making a bot that perfectly plays Connect 4. Technically perfectly play is easy: you just need to search the game tree. However, there are over 4 trillion game states in the game tree, which is not feasable to explore. The real engineering challenge is figuring out how you can as little as the tree as fast as you can while remaining perfect.
+In this project, I set out to solve Connect 4. In practice, what that means is making a bot that perfectly plays Connect 4. Technically perfectly play is easy: you just need to search the game tree. However, there are over 4 trillion game states in the game tree, which is not feasable to explore. The real engineering challenge is figuring out how you can explore as little of the tree as fast as you can while still playing perfectly.
 
 ## Testing
 For each improvement I made to the solver, I recorded the average time to solve (in seconds) and average number of positions searched for 6 different types of positions. 
